@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+
+# Local env files
+backend/.env
+.env
+
+# Build outputs
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
